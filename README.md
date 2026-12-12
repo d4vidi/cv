@@ -17,6 +17,10 @@ single-pager: every entry is a full-width card with its circle beside the headli
 dialogs and no animations.
 It's laid out for A4 printing, so the browser's "Save as PDF" gives a clean 3-page CV.
 
+The printable version also shows a direct email and phone, read from a git-ignored `.env`
+(copy `.env.example`). Either one that isn't set is left out, so builds without a `.env`
+(e.g. the GitHub Pages deploy) carry neither. Note that whatever is set is baked into that build's bundle.
+
 `dist/` is fully static and uses relative paths, so it can be hosted from any path
 on any static host.
 

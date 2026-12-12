@@ -12,6 +12,10 @@ export const PROFILE = {
   headline: 'Frontend & Mobile Developer · Animation & Visual effects · Infrastructure & dev-tools',
   span: 'Curriculum vitae · 2002 — 2026',
   location: 'Tel Aviv, Israel',
+  // Shown on the printable version only. Read from .env (kept out of git; see .env.example), so
+  // either may be missing, e.g. in CI builds.
+  email: import.meta.env.VITE_CONTACT_EMAIL,
+  phone: import.meta.env.VITE_CONTACT_PHONE,
   linkedin: 'https://www.linkedin.com/in/amit-davidi-6684a14/',
   github: 'https://github.com/d4vidi',
   website: 'https://d4vidi.github.io/cv/',
