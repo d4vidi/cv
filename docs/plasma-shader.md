@@ -6,7 +6,7 @@ A walkthrough of `src/components/PlasmaShader.jsx`: the hover background of the 
 
 ---
 
-## 0. Background: what a fragment shader is
+## Background: what a fragment shader is
 
 A fragment shader is a small program the GPU runs **once per pixel, in parallel**. It answers a single question: *what color is this pixel?* Each run knows only its own pixel's position, plus a few shared inputs called **uniforms**.
 
